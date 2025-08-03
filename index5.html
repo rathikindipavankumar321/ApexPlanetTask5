@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capstone Web App</title>
+  <link rel="stylesheet" href="styles5.css" />
+</head>
+<body>
+  <header>
+    <h1>My Capstone Project</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About This Project</h2>
+      <p>This is a responsive and optimized web application built using HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <ul>
+        <li>Responsive Design</li>
+        <li>Lazy Loading Images</li>
+        <li>Fast and Lightweight</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Image Gallery (Lazy Loading)</h2>
+      <img src="placeholder.jpg" data-src="real-image1.jpg" alt="Feature 1" class="lazy-load" />
+      <img src="placeholder.jpg" data-src="real-image2.jpg" alt="Feature 2" class="lazy-load" />
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Capstone Project</p>
+  </footer>
+
+  <script src="script5.js" defer></script>
+</body>
+</html>
